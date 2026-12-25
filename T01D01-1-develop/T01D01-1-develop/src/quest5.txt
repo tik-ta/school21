@@ -1,0 +1,10 @@
+cd door_management_files
+cd door_configuration
+nano door_1.conf
+ClOSESTATUS: CLOSED -> ClOSESTATUS: OPEN
+cd ..
+cd ..
+touch quest5.txt
+git add .
+git commit -m "Задание 5"
+git push origin master:develop
